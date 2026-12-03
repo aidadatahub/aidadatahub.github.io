@@ -9,22 +9,25 @@ datacite:
   url: "https://datahub.aida.scilifelab.se/10.23698/aida/handostar"
   author:
   - name: "Michael Axenhus"
-    "@id": ""
+    "@id": "https://orcid.org/0000-0002-2476-4465"
     "@type": "Person"
   - name: "Anna Wallin"
-    "@id": ""
+    #"@id": ""
     "@type": "Person"
   - name: "Jonas Havela"
-    "@id": ""
+    #"@id": ""
     "@type": "Person"
   - name: "Sara Severin"
-    "@id": ""
+    "@id": "https://orcid.org/0000-0002-3564-2850"
     "@type": "Person"
   - name: "Ablikim Karahan"
-    "@id": ""
+    #"@id": ""
     "@type": "Person"
   - name: "Martin Magnéli"
-    "@id": ""
+    "@id": "https://orcid.org/0000-0003-0341-0227"
+    "@type": "Person"
+  - name: "Max Gordon"
+    "@id": "https://orcid.org/0000-0002-8080-5815"
     "@type": "Person"
   publisher:
     "@type": "Organization"
@@ -32,12 +35,15 @@ datacite:
   copyrightYear: 2026
   copyrightHolder:
   - name: "Max Gordon"
-    "@id": ""
+    "@id": "https://orcid.org/0000-0002-8080-5815"
     "@type": "Person"
+  - name: "Karolinska Institutet"
+    url: "https://ki.se/"
+    "@type": "Organization"
   provider:
   - name: "Max Gordon"
-    email: ""
-    "@id": ""
+    email: "max.gordon@ki.se"
+    "@id": "https://orcid.org/0000-0002-8080-5815"
     "@type": "Person"
   - name: "AIDA Data Hub"
     email: "aida-data@nbis.se"
@@ -68,7 +74,7 @@ datacite:
       Axenhus M, Havela J, Wallin A, Severin S, Karahan A, Gordon M, et al. Deep learning can be used for accurate classification of hand osteoarthritis using plain radiographs. J Exp Orthop. 2026; 13:e70639. https://doi-org.proxy.kib.ki.se/10.1002/jeo2.70639
 other:
   shortName: "HANDOSTAR"
-  origin: ""
+  origin: "Clinical"
   status: "Completed"
   annotation: |
     All images were annotated independently by two senior orthopaedic surgeons. In cases of disagreement or non-overlapping classifications, a final label was assigned through consensus discussion. (see original paper for details).
